@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Online Shopping | ShopZone</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#131921">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ShopZone">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <section class="hero" id="hero" aria-label="Featured offers"></section>
+  <div class="container home-body">
+    <section class="block"><h2>Shop by category</h2><div class="tiles" id="catTiles"></div></section>
+    <section class="block"><div class="block-head"><h2>Best sellers</h2><a href="products.html?sort=popular">See all</a></div><div class="scroller" id="bestSellers"></div></section>
+    <section class="block"><div class="block-head"><h2>Deals &amp; discounts</h2><a href="products.html?onSale=true">See all deals</a></div><div class="scroller" id="deals"></div></section>
+    <section class="block"><div class="block-head"><h2>New arrivals</h2><a href="products.html?new=true">See all</a></div><div class="scroller" id="newArrivals"></div></section>
+    <section class="block"><div class="block-head"><h2>Recommended for you</h2><a href="products.html?featured=true">See all</a></div><div class="scroller" id="recommended"></div></section>
+    <section class="block"><div class="block-head"><h2>Trending now</h2><a href="products.html?sort=rating">See all</a></div><div class="scroller" id="trending"></div></section>
+    <div id="categorySections"></div>
+    <section class="block"><h2>Top brands</h2><div class="chips" id="brands"></div></section>
+  </div>
+</main>
+<div id="site-footer"></div>
+<div id="toasts"></div>
+<script src="js/api.js"></script>
+<script src="js/seed-data.js"></script>
+<script src="js/local-api.js"></script>
+<script src="js/cart-store.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

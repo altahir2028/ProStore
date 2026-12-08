@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "ShopZone",
+  "short_name": "ShopZone",
+  "description": "ShopZone demo store: browse, add to cart and order, even offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#131921",
+  "theme_color": "#131921",
+  "lang": "en",
+  "categories": ["shopping"],
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "images/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Today's deals", "url": "products.html?onSale=true" },
+    { "name": "My cart", "url": "cart.html" },
+    { "name": "My orders", "url": "orders.html" }
+  ]
+}
